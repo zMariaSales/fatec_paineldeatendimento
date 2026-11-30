@@ -1,0 +1,415 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+p {
+  color: navajowhite;
+  margin: 0px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8f5;
+  color: #74515f;
+}
+
+.app {
+  max-width: 1100px;
+}
+
+/* CABEÇALHO */
+
+.topo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+  height: 154px;
+  margin-top: 15px;
+
+}
+.titulo {
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo p {
+  color: #74515f;
+}
+
+.tituloGelato {
+  height:60px ;
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.marca > span {
+  font-size: 45px;
+}
+
+.marca img {
+  width: 100px;
+  height: 140px;
+  object-fit: contain;
+}
+
+.marca h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 60px;
+  color: #e879a5;
+  margin: 0;
+}
+
+.marca p {
+  margin: 15px 0 0;
+}
+
+.fotosSabores {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+/* PAINEL DE CHAMADA */
+
+.painel-chamada {
+  background: #bd7895;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.painel-chamada h2 {
+  font-size: 18px;
+}
+
+.painel-chamada strong {
+  display: block;
+  font-size: 42px;
+  margin: 12px;
+}
+
+/* CONTROLES */
+
+.controles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.card-controle {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #0000000c;
+}
+
+.card-controle h2 {
+  color: #a95678;
+  font-size: 19px;
+}
+.lista-sabores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card-sabor {
+    margin: 10px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px #0000000c;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.imagem-produto {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #e8c7d4;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* BOTÕES */
+
+button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.btn-adicionar {
+  background: #bd7895;
+  color: white;
+}
+
+.btn-chamar {
+  background: #70a783;
+  color: white;
+  margin-top: 20px;
+}
+
+.btn-finalizar {
+  background: #e9b7ca;
+  color: #75465a;
+}
+
+/* ESTATÍSTICAS */
+
+.estatisticas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.estatisticas div {
+  background: #f5dce5;
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.estatisticas strong {
+  font-size: 24px;
+  color: #a95678;
+}
+
+/* SEÇÕES */
+
+.secao-preparo,
+.secao-fila,
+.secao-chamadas,
+.sabores{
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px #0000000c;
+}
+
+.secao-promocao{
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px #0000000c;
+
+}
+
+h2 {
+  color: #ffffff;
+}
+
+/* PEDIDO EM PREPARO */
+
+.pedido-preparo {
+  background: #e3f0e3;
+  padding: 18px;
+  border-radius: 12px;
+  color: #39744c;
+}
+
+.pedido-preparo strong {
+  font-size: 21px;
+}
+
+.status-preparo {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* FILA DE PEDIDOS */
+
+.pedido-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border-bottom: 1px solid #f0e1e7;
+}
+
+.pedido-fila p {
+  margin-bottom: 0;
+}
+
+.informacao-fila {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.informacao-fila span {
+  font-size: 11px;
+  color: #a17c43;
+  font-weight: bold;
+}
+
+.informacao-fila strong {
+  color: #a95678;
+}
+
+/* CHAMADAS */
+
+.lista-chamadas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lista-chamadas div {
+  background: #f5dce5;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px;
+}
+
+.lista-chamadas strong {
+  font-size: 22px;
+  color: #a95678;
+}
+
+.lista-chamadas span {
+  font-size: 12px;
+}
+
+/* SABORES */
+
+.lista-sabores {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lista-sabores span {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* PROMOÇÃO */
+
+.promocao {
+  background:#bd7895 ;
+  text-align: center;
+  padding: 18px;
+  border-radius: 15px;
+}
+
+.card-foto-promocao {
+    width: 350px;
+    height: 350px;
+    background-color: #ffe0eb;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 30px auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.card-foto-promocao img {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardapio {
+  background: #bd7895;
+  text-align: center;
+  padding: 18px;
+  border-radius: 15px;
+}
+
+/* LISTA VAZIA */
+
+.vazio {
+  color: #9d8790;
+  font-style: italic;
+}
+
+.promocao-p {
+  color: #a95678;
+}
+/* RODAPÉ */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #a95678;
+  font-weight: bold;
+}
+
+/* CELULAR */
+
+@media (max-width: 650px) {
+  .app {
+    padding: 14px;
+  }
+
+  .controles {
+    grid-template-columns: 1fr;
+  }
+
+  .estatisticas {
+    grid-template-columns: 1fr;
+  }
+
+  .pedido-fila {
+    gap: 10px;
+  }
+
+  .marca h1 {
+    font-size: 40px;
+  }
+}
