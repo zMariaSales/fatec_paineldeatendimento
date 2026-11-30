@@ -10,6 +10,14 @@ p {
   margin: 0px;
 }
 
+.pedido-preparo p {
+  color: #a95678;
+}
+
+.pedido-fila p {
+  color: #a95678;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
